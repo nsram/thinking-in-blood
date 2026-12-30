@@ -1,0 +1,1003 @@
+{
+  "BLOOD": "0.0.25",
+  "rows": [
+    {
+      "id": "01.1",
+      "ok": true,
+      "kind": "value",
+      "actual": "82",
+      "type": "u64",
+      "hash": "861b26aecfda8fd7210b4417cc959caf5357ba49aa8956a0d3250aed477d7906"
+    },
+    {
+      "id": "01.2",
+      "ok": true,
+      "kind": "value",
+      "actual": "70",
+      "type": "u64",
+      "hash": "4a32cc85d296d3903f97fa1fa077acfd86870661782119922966e8420fc6f493"
+    },
+    {
+      "id": "01.3",
+      "ok": true,
+      "kind": "checked",
+      "actual": "ok: check\n",
+      "hash": "eaf5d87a2d400fcd60254d49197646376a86636f12d527361672ede45f056f84"
+    },
+    {
+      "id": "01.4",
+      "ok": true,
+      "kind": "value",
+      "actual": "82 seats",
+      "type": "str",
+      "hash": "0b1ecacaffedf9c1e518be7fd124dda09965aa8a0ad75ea1313eb33973e5d2c1"
+    },
+    {
+      "id": "02.1",
+      "ok": true,
+      "kind": "value",
+      "actual": "2",
+      "type": "u64",
+      "hash": "0a6f01bb00b9f07ffae7bbfe537205a6282c38d377fad9eaa76feff650810731"
+    },
+    {
+      "id": "02.2",
+      "ok": true,
+      "kind": "value",
+      "actual": "(80, 82)",
+      "type": "(u64, u64)",
+      "hash": "6b27f66cecdf1075e7e8ad9f764170ab8c0d6526a02e4d29d423428082334bbf"
+    },
+    {
+      "id": "02.3",
+      "ok": true,
+      "kind": "value",
+      "actual": "(10, 10, 10, 10)",
+      "type": "(u64, u64, u64, u64)",
+      "hash": "5fa5437010bd3a3086e195ce1145af4902e687c36a057d13e2d334a975284dc2"
+    },
+    {
+      "id": "02.4",
+      "ok": true,
+      "kind": "failed",
+      "actual": "integer_overflow",
+      "type": "",
+      "hash": "6a5f3e0a9b57577b9d93f10e8fa74223cf2139d21d8c64f777504bda3a9fbd8d"
+    },
+    {
+      "id": "02.5",
+      "ok": true,
+      "kind": "value",
+      "actual": "(2, 1, 2.5)",
+      "type": "(i64, i64, f64)",
+      "hash": "fcb8adf401a1e832180446175806cd0bbdafd5264758d1449d4de65be8c5009d"
+    },
+    {
+      "id": "02.6",
+      "ok": true,
+      "kind": "value",
+      "actual": "(-2, -1)",
+      "type": "(i64, i64)",
+      "hash": "b45d824f0bd33fcdde20582d1cc0da627f09775db0fbbfc611aa151f3f9bf1b4"
+    },
+    {
+      "id": "02.7",
+      "ok": true,
+      "kind": "value",
+      "actual": "(false, 0.30000000000000004)",
+      "type": "(bool, f64)",
+      "hash": "16ee8b206f1625e269a9c35a1d538cc6cd4c9116f76a61a8cabec3d1894e93fe"
+    },
+    {
+      "id": "02.8",
+      "ok": true,
+      "kind": "value",
+      "actual": "(5.0, 3)",
+      "type": "(f64, i64)",
+      "hash": "471b5129ca6d52b188a7db7e72be23f8d2ed53452427a35c4f96ea559f57833d"
+    },
+    {
+      "id": "02.9",
+      "ok": true,
+      "kind": "value",
+      "actual": "(65, 233, 2)",
+      "type": "(u32, u32, u64)",
+      "hash": "f7daab865971c4a0ba24ac998acfca6b917ce226e0a1f347e7cc2905a22936ed"
+    },
+    {
+      "id": "02.10",
+      "ok": true,
+      "kind": "value",
+      "actual": "false",
+      "type": "bool",
+      "hash": "b491f82d3f5c1358f8ac6812b962e2d8d36a84c401a41b59e68cca049af237e9"
+    },
+    {
+      "id": "02.11",
+      "ok": true,
+      "kind": "value",
+      "actual": "(retry, pass, pass)",
+      "type": "(str, str, str)",
+      "hash": "1a8b9fcbc88b41a9efab4aa61e887eaa1ea473e9d44c6c84f985bdbf90211502"
+    },
+    {
+      "id": "02.12",
+      "ok": true,
+      "kind": "value",
+      "actual": "(32.0, 100.0, -40.0)",
+      "type": "(f64, f64, f64)",
+      "hash": "c3120a33051aa7de32ae23e8769bbf938959cdd5fe90e074b344a885bf60fba7"
+    },
+    {
+      "id": "02.13",
+      "ok": true,
+      "kind": "value",
+      "actual": "(false, true, true, false)",
+      "type": "(bool, bool, bool, bool)",
+      "hash": "b7285664de506dd443ee5e4dcb6bc9c27816c6bbba3fad0df45ef68d6fd70f1c"
+    },
+    {
+      "id": "03.1",
+      "ok": true,
+      "kind": "value",
+      "actual": "16",
+      "type": "i64",
+      "hash": "7759f8177f7baf805902533de30cdaf225257c25f31ec248966844f4a1afc717"
+    },
+    {
+      "id": "03.2",
+      "ok": true,
+      "kind": "value",
+      "actual": "(16, 1)",
+      "type": "(i64, i64)",
+      "hash": "95b5e153a1126fa00cbd1bb856c20f4cc82b3abbb2d0245887fc62d7a9785802"
+    },
+    {
+      "id": "03.3",
+      "ok": true,
+      "kind": "value",
+      "actual": "1048576",
+      "type": "i64",
+      "hash": "4750aed8b1c893b472b30f66d9abc20d132060851091cbe34a8303da6083a267"
+    },
+    {
+      "id": "03.4",
+      "ok": true,
+      "kind": "pass",
+      "actual": "small powers",
+      "type": "",
+      "hash": "de17612115f2560f0935856875ce6c986d4e963251ea697769c7a8be81ad5d0e"
+    },
+    {
+      "id": "03.5",
+      "ok": true,
+      "kind": "value",
+      "actual": "(0, 1, 21)",
+      "type": "(u64, u64, u64)",
+      "hash": "0b8cebe71568293614ed722b25acdd7b1b6baf571725dd8f015cf43deef0f228"
+    },
+    {
+      "id": "04.1",
+      "ok": true,
+      "kind": "value",
+      "actual": "-3",
+      "type": "i64",
+      "hash": "788d2996f94e6eb95e571a03d8a37797260864f273d2a090b429adc6036a5004"
+    },
+    {
+      "id": "04.2",
+      "ok": true,
+      "kind": "value",
+      "actual": "false",
+      "type": "bool",
+      "hash": "e164d2a1f2dc044bb1bdc51c052833350a340d19aba7e6f353a747e6da504a15"
+    },
+    {
+      "id": "04.3",
+      "ok": true,
+      "kind": "value",
+      "actual": "(true, false)",
+      "type": "(bool, bool)",
+      "hash": "2198f64f05bbc72b538aa9b0660c05a2f88224bae1870def32007966bbca06f6"
+    },
+    {
+      "id": "04.4",
+      "ok": true,
+      "kind": "value",
+      "actual": "[0, 4, 8]",
+      "type": "Vec<i64>",
+      "hash": "579b629d46b59eb8dea4e1b45b7e6fd0b3878e5007c1d6d4ac11b32f8b01603e"
+    },
+    {
+      "id": "04.5",
+      "ok": true,
+      "kind": "value",
+      "actual": "(true, true)",
+      "type": "(bool, bool)",
+      "hash": "a84587eeb5c17a4220d9cd3a9a0b9b7a3be3a1976b125046d0c171ab47f284c8"
+    },
+    {
+      "id": "04.6",
+      "ok": true,
+      "kind": "pass",
+      "actual": "empty, single and several",
+      "type": "",
+      "hash": "876f9b1f3eaac60162f4bd4f727b9885aa73a58064c363d2ed7c937e676f9f25"
+    },
+    {
+      "id": "04.7",
+      "ok": true,
+      "kind": "value",
+      "actual": "Expr.Mul { 0: Expr.Add { 0: Expr.X, 1: Expr.Num { 0: 3 } }, 1: Expr.Num { 0: 2 } }",
+      "type": "Expr",
+      "hash": "fe0cb731106e3fcb6a6346ca725bdbfd65ad9cd41ddc3cbd6c76acecbf4c721e"
+    },
+    {
+      "id": "05.1",
+      "ok": true,
+      "kind": "value",
+      "actual": "(below zero, recorded, missing)",
+      "type": "(str, str, str)",
+      "hash": "4e5f83eaa5801b25d87649422ec30a356ea13483840757ed41f05585e4209f1a"
+    },
+    {
+      "id": "05.2",
+      "ok": true,
+      "kind": "error",
+      "actual": "non_exhaustive_match: no arm matches `None`; add an arm for each, or a `_ =>` arm\n      match x { .Some(n) => n }\n      ^",
+      "type": "",
+      "hash": "cc5cb10eabce4b32ecc7b2fce25f4521ef73a1daf4484c2c9e41a43790ce49ca"
+    },
+    {
+      "id": "05.3",
+      "ok": true,
+      "kind": "value",
+      "actual": "(0, 0, 0, 4)",
+      "type": "(i64, i64, i64, i64)",
+      "hash": "de8b6153994b860ed9975625bdbbbe55e6202747fe3abed69cd426d61ec13199"
+    },
+    {
+      "id": "05.4",
+      "ok": true,
+      "kind": "defined",
+      "actual": "defined Expr",
+      "type": "",
+      "hash": "1f2783200ad4260653b064edcbae6c3b49e3e748c801c5f1aabd1008ecb44899"
+    },
+    {
+      "id": "05.5",
+      "ok": true,
+      "kind": "value",
+      "actual": "14",
+      "type": "i64",
+      "hash": "4ba467e32a0d7881c60f1dee105cd5c598a1c73b02b3744fdb3cb6d5b61c6805"
+    },
+    {
+      "id": "05.6",
+      "ok": true,
+      "kind": "value",
+      "actual": "(true, false)",
+      "type": "(bool, bool)",
+      "hash": "354b0b90eac718e89330c13286daf3d113967ab6ddbb13ff146d745f4f1da7cd"
+    },
+    {
+      "id": "05.7",
+      "ok": true,
+      "kind": "defined",
+      "actual": "defined simplify",
+      "type": "",
+      "hash": "160a881855bb9bd9b81a16a1e15a972b00b09ac8ee780c054d623a23b577a553"
+    },
+    {
+      "id": "05.8",
+      "ok": true,
+      "kind": "pass",
+      "actual": "one rewrite preserves the answer",
+      "type": "",
+      "hash": "37e849550ddef2b0c03372ecba7d09444a342e6f6d35b85266320d353909a8ae"
+    },
+    {
+      "id": "06.1",
+      "ok": true,
+      "kind": "value",
+      "actual": "9",
+      "type": "i64",
+      "hash": "77dfd1a1c03ea1002b405c25cdb5bba5f68727c4f1f04615d5f69628dcf2a744"
+    },
+    {
+      "id": "06.2",
+      "ok": true,
+      "kind": "value",
+      "actual": "[4, 0, 9, 25]",
+      "type": "Vec<i64>",
+      "hash": "e4437384aec24394069bd0ef624c7937a5df716f8eb6fd7830f65a7475a7afa5"
+    },
+    {
+      "id": "06.3",
+      "ok": true,
+      "kind": "value",
+      "actual": "[0, 3, 5]",
+      "type": "Vec<i64>",
+      "hash": "1cc23494062937d4eb11544398c550dff4b692654596ef06d616fa9069431a26"
+    },
+    {
+      "id": "06.4",
+      "ok": true,
+      "kind": "value",
+      "actual": "6",
+      "type": "i64",
+      "hash": "8026dd342ab196cf4dc502b5ab473efa051a6f23328a33f0abf0d0481e01b6b2"
+    },
+    {
+      "id": "06.5",
+      "ok": true,
+      "kind": "value",
+      "actual": "30",
+      "type": "i64",
+      "hash": "17d6de0108cbcb25105e1020797d3fc14219d6abb0cfde2c56a3742c10385a35"
+    },
+    {
+      "id": "06.6",
+      "ok": true,
+      "kind": "value",
+      "actual": "(2, 2)",
+      "type": "(u64, u64)",
+      "hash": "91d7b2e81fcdf3c447dffc9acec46171c7340b01b3cb7562f1f27ca7d0fd22e0"
+    },
+    {
+      "id": "06.7",
+      "ok": true,
+      "kind": "defined",
+      "actual": "defined Op",
+      "type": "",
+      "hash": "92eeb6e5fd2d6603d818a2eae7cd90dcf1b8f6b68f5f75634a9d4bb7342383e7"
+    },
+    {
+      "id": "06.8",
+      "ok": true,
+      "kind": "defined",
+      "actual": "defined walk",
+      "type": "",
+      "hash": "544184a31c4b0cad9d74d38951ff211b455e1ec6e6fa0bf24a9f5101e296b877"
+    },
+    {
+      "id": "06.9",
+      "ok": true,
+      "kind": "value",
+      "actual": "(14, 5)",
+      "type": "(i64, i64)",
+      "hash": "8732d3d17ca35fd25d6fec33edb066754ea0258622d52ab6327dee546283523b"
+    },
+    {
+      "id": "06.10",
+      "ok": true,
+      "kind": "value",
+      "actual": "(8, false)",
+      "type": "(i64, bool)",
+      "hash": "151c1d2670f26ac27484ecb342c4555fc78699baaa381faf186de02007eeda5c"
+    },
+    {
+      "id": "07.1",
+      "ok": true,
+      "kind": "value",
+      "actual": "(13, 5)",
+      "type": "(i64, i64)",
+      "hash": "31e1ba6ae563f555e1bb892b1a66273f9b84f6ccbc0497eebf96eba54a6d39f5"
+    },
+    {
+      "id": "07.2",
+      "ok": true,
+      "kind": "value",
+      "actual": "18",
+      "type": "i64",
+      "hash": "13ef5a604d159f0766cfc9024e1551825a8239fe1dd763512c47242e779c2547"
+    },
+    {
+      "id": "07.3",
+      "ok": true,
+      "kind": "error",
+      "actual": "use_after_move: use of moved value `xs` (moved at expr 2) — `.clone()` `xs` before moving it\n      xs.len()\n      ^",
+      "type": "",
+      "hash": "de6d81b5b5011ab8e970265143b999a1101c8207013426f8667908c5d5c4e710"
+    },
+    {
+      "id": "07.4",
+      "ok": true,
+      "kind": "value",
+      "actual": "2",
+      "type": "u64",
+      "hash": "94d4ac574e08286f66236df6f9ff697402b757615e1b5d9aac8fc48f717c1ec1"
+    },
+    {
+      "id": "07.5",
+      "ok": true,
+      "kind": "value",
+      "actual": "orbit",
+      "type": "view str",
+      "hash": "678a62193575f1845e18c5626702675978811a6b87eae996392a9d6ba7084e43"
+    },
+    {
+      "id": "07.6",
+      "ok": true,
+      "kind": "pass",
+      "actual": "a temporary loan",
+      "type": "",
+      "hash": "07e6c8a4e0798c6c23b18ee24691e497da842228f65c1523cefeabc3182c2889"
+    },
+    {
+      "id": "08.1",
+      "ok": true,
+      "kind": "pass",
+      "actual": "missing or present",
+      "type": "",
+      "hash": "74ea5524433a5a65aef0e881ff841a03313749698b25c2d1e1ac05f501ff2b98"
+    },
+    {
+      "id": "08.2",
+      "ok": true,
+      "kind": "value",
+      "actual": "100",
+      "type": "u64",
+      "hash": "b2b6ac84690ceb2ed1359222e3b27f4074decc1231fcb334f99d0681d6808545"
+    },
+    {
+      "id": "08.3",
+      "ok": true,
+      "kind": "value",
+      "actual": "(100, 0)",
+      "type": "(u64, u64)",
+      "hash": "dad06315b0ab7936f997a8ecdac42a93f2f6945d338fe745a28744895cfef377"
+    },
+    {
+      "id": "08.4",
+      "ok": true,
+      "kind": "value",
+      "actual": "101",
+      "type": "u64",
+      "hash": "6182df9597b0112eaf6efeccb726de5ad02fe7989ec78fb236ed1e7b7f89987f"
+    },
+    {
+      "id": "08.5",
+      "ok": true,
+      "kind": "value",
+      "actual": "(800, 0)",
+      "type": "(u64, u64)",
+      "hash": "bb1d01b21a9fdfdc0dd004208a0564a2eaf3fdab5ac5983edef35833b9d4d367"
+    },
+    {
+      "id": "09.1",
+      "ok": true,
+      "kind": "value",
+      "actual": "(8, 12)",
+      "type": "(u64, u64)",
+      "hash": "6e0f3726f0e0b1fe9ac1e98ccbeabe92f7b7e883cb2f1a104e0dbe0b912603f5"
+    },
+    {
+      "id": "09.2",
+      "ok": true,
+      "kind": "pass",
+      "actual": "fixed time",
+      "type": "",
+      "hash": "5a985597d05e785fc8a33c2f9c8acc2cc7ac49b47f83bcf5e056f9e991e8ec2d"
+    },
+    {
+      "id": "09.3",
+      "ok": true,
+      "kind": "defined",
+      "actual": "defined Trial",
+      "type": "",
+      "hash": "6bcc7ebe3df8e9dd65b918377e449d63cb7926730c74b3f040ce6a9cc1c8a1d6"
+    },
+    {
+      "id": "09.4",
+      "ok": true,
+      "kind": "value",
+      "actual": "(false, true)",
+      "type": "(bool, bool)",
+      "hash": "9a6307036d97865b2ef8b76106349d27f37266f210acbb0c00ecaad19990ef57"
+    },
+    {
+      "id": "09.5",
+      "ok": true,
+      "kind": "pass",
+      "actual": "same score, different policy",
+      "type": "",
+      "hash": "da557ab26d23f24f74784eb2320b2cf48e4c99f25c3f00e5c5937cd6a979527e"
+    },
+    {
+      "id": "09.6",
+      "ok": true,
+      "kind": "pass",
+      "actual": "rejection and invalid input differ",
+      "type": "",
+      "hash": "c0c1578b54061c1a339b398d75e5cf0889153edf2bc23d4c80cbe80c37a12931"
+    },
+    {
+      "id": "10.1",
+      "ok": true,
+      "kind": "value",
+      "actual": "(26, 38)",
+      "type": "(u64, u64)",
+      "hash": "809b11a7edd38b300b08864d7f29b2a8c2fb3e566d03d6d2c7de99bea96d4ff9"
+    },
+    {
+      "id": "10.2",
+      "ok": true,
+      "kind": "defined",
+      "actual": "defined handle",
+      "type": "",
+      "hash": "c6a699e80bc22fa6a67c3e7b905f94083993b31bb1ee6539b98483453113ed3e"
+    },
+    {
+      "id": "10.3",
+      "ok": true,
+      "kind": "pass",
+      "actual": "resume or stop",
+      "type": "",
+      "hash": "b0b5e35c80136d84befee33f0863b546087465525407d75103abadefe76c51d9"
+    },
+    {
+      "id": "10.4",
+      "ok": true,
+      "kind": "value",
+      "actual": "(true, true)",
+      "type": "(bool, bool)",
+      "hash": "78e1f41935cb74c7ea9be4fb7b5d2ed5e802d531c75cbf590d55441115a01c02"
+    },
+    {
+      "id": "11.1",
+      "ok": true,
+      "kind": "value",
+      "actual": "(22, 17)",
+      "type": "(u64, u64)",
+      "hash": "b1121c0d78cfaac467cf135ca5dff7641f2fbbcbada6a0514fd23c53282eb5fa"
+    },
+    {
+      "id": "12.1",
+      "ok": true,
+      "kind": "value",
+      "actual": "25",
+      "type": "u64",
+      "hash": "4fe31f80b6c2ed8563e91dad9cf153276b33e784fed21045b359090b97abf7d9"
+    },
+    {
+      "id": "12.2",
+      "ok": true,
+      "kind": "value",
+      "actual": "true",
+      "type": "bool",
+      "hash": "a259f530b04b1e58ff8f1aea7b8083cc53db1ab0307f0338823412c8034bf4d0"
+    },
+    {
+      "id": "13.1",
+      "ok": true,
+      "kind": "value",
+      "actual": "18",
+      "type": "u64",
+      "hash": "f4747e4c2b47b97c254e0dc79e67779aadbbd37df264e65d5dc9fd2ab2828fbf"
+    },
+    {
+      "id": "13.2",
+      "ok": true,
+      "kind": "value",
+      "actual": "2",
+      "type": "u64",
+      "hash": "a0a05721a017fb590e8daf61cf8d56a20f21a83024e9ca1d129f40ac5d08c1ef"
+    },
+    {
+      "id": "13.3",
+      "ok": true,
+      "kind": "value",
+      "actual": "((false, true), (true, false))",
+      "type": "((bool, bool), (bool, bool))",
+      "hash": "10d5f138aa61f484f9d6212a3340130da16c5b20403f8e5b9887b1aa163e5d52"
+    },
+    {
+      "id": "14.1",
+      "ok": true,
+      "kind": "value",
+      "actual": "(true, true, true)",
+      "type": "(bool, bool, bool)",
+      "hash": "b5cf9447d94b0bdd87a0d9d9d6edccf8ec63743ab56cfe6a30e69097c6810128"
+    },
+    {
+      "id": "14.2",
+      "ok": true,
+      "kind": "error",
+      "actual": "linear_not_consumed: linear value `q` must be consumed before scope exit\n      q.close()\n      ^\nhint: consume `q` on every exit path (e.g. `close(move q)` or return it)",
+      "type": "",
+      "hash": "aea4aa7e1316b4dda977807f233f83c50992f727233f73e2a4a664c343a9c5b5"
+    },
+    {
+      "id": "15.1",
+      "ok": true,
+      "kind": "value",
+      "actual": "(4, 4)",
+      "type": "(u64, u64)",
+      "hash": "6863b7323df62a3e52ba12f26bcad534adaa78712c215d16751706c448998706"
+    },
+    {
+      "id": "15.2",
+      "ok": true,
+      "kind": "error",
+      "actual": "service_wiring: this concurrent construct needs `std.tasks.Tasks`, which the enclosing definition does not hold\n      all { 4u64, 9u64 }\n      ^\nhint: add `needs { std.tasks.Tasks }` after the return type (`fn f(...) -> R needs { std.tasks.Tasks }`), or wire `provide { std.tasks.PoolTasks } { ... }` at the root",
+      "type": "",
+      "hash": "79a270fcbddfc99bf431de0532d3b69627451a26c95b7fbaca16db7183b0daab"
+    },
+    {
+      "id": "15.3",
+      "ok": true,
+      "kind": "checked",
+      "actual": "ok: check\n",
+      "hash": "01efd8251c834d37dd6fd868b0d08fd7b2e45cd0384ce20e567d2553db2d467c"
+    },
+    {
+      "id": "16.1",
+      "ok": true,
+      "kind": "value",
+      "actual": "([16, 4, 1, 9], 30)",
+      "type": "(Vec<i64>, i64)",
+      "hash": "29ef96d6260cad0c91efd79b9dbfcf34dbccf5f592b003fb81466e3f3514ec67"
+    },
+    {
+      "id": "16.2",
+      "ok": true,
+      "kind": "value",
+      "actual": "30",
+      "type": "i64",
+      "hash": "73a097d1c701394155d442317e2c1afbdf071d27173c52047d011780553f2667"
+    },
+    {
+      "id": "16.3",
+      "ok": true,
+      "kind": "value",
+      "actual": "(1.0, 0.0)",
+      "type": "(f64, f64)",
+      "hash": "6564d6dededd216c030b5b2285ef11132b523a6540af50349e258fe3ebdd4e65"
+    },
+    {
+      "id": "17.1",
+      "ok": true,
+      "kind": "value",
+      "actual": "(true, true, false)",
+      "type": "(bool, bool, bool)",
+      "hash": "60fc25f0eccc5f2427dead891b4f2e32959f79172d52858e96968996b3755029"
+    },
+    {
+      "id": "17.2",
+      "ok": true,
+      "kind": "value",
+      "actual": "1.5",
+      "type": "f64",
+      "hash": "d200d8ac42b532490590dcb0b83a5695e0f572d8bc12ef7fba6ff95c73f1a392"
+    },
+    {
+      "id": "17.3",
+      "ok": true,
+      "kind": "value",
+      "actual": "8.0",
+      "type": "f64",
+      "hash": "e5c24755e6667afb3269f544c5a7170e2af4edb2585cbaa77aac06c8e09f8fc2"
+    },
+    {
+      "id": "17.4",
+      "ok": true,
+      "kind": "defined",
+      "actual": "defined scores",
+      "type": "",
+      "hash": "dff04634bdfb206cd4c0b0cff2c059e45fedd4c5f79f4454d5dc2005abf49030"
+    },
+    {
+      "id": "17.5",
+      "ok": true,
+      "kind": "value",
+      "actual": "(2, 1)",
+      "type": "(u64, u64)",
+      "hash": "352c01eef07a827266b5f8d1d57b072bfa8e3c692ac72a04f4b56d5d714a42fe"
+    },
+    {
+      "id": "17.6",
+      "ok": true,
+      "kind": "pass",
+      "actual": "the split as implemented",
+      "type": "",
+      "hash": "9de809765549b7b7a2ae5c609cfe0db0554306d0fd11b9a540323cc7c224449d"
+    },
+    {
+      "id": "18.1",
+      "ok": true,
+      "kind": "pass",
+      "actual": "first booking",
+      "type": "",
+      "hash": "0c54f7212fb4b9f848ec86f4ed24a3fae583f0899a7288e4cb886228094a3284"
+    },
+    {
+      "id": "18.2",
+      "ok": true,
+      "kind": "value",
+      "actual": "(1, 2, 3)",
+      "type": "(u64, u64, u64)",
+      "hash": "f2e9a31dc4fc9816a699e14ec7e3d4c6d870b426d0f660f417bee0af1cc22c80"
+    },
+    {
+      "id": "18.3",
+      "ok": true,
+      "kind": "failed",
+      "actual": "assertion_failed",
+      "type": "",
+      "hash": "037c715429eb106c89c7c528bed733a872c3b802d2ca6568fd1da84663759053"
+    },
+    {
+      "id": "18.4",
+      "ok": true,
+      "kind": "pass",
+      "actual": "last seat and full room",
+      "type": "",
+      "hash": "2841e2ce0e7546ad14b0c1004b75718f0e86e067c33f9060ea8f3b39d2e2ecea"
+    },
+    {
+      "id": "18.5",
+      "ok": true,
+      "kind": "pass",
+      "actual": "compare with the midpoint",
+      "type": "",
+      "hash": "8798417d1cc2b8725f07e17144ee7ef04f017bd02d3597b78df173b47444607a"
+    },
+    {
+      "id": "18.6",
+      "ok": true,
+      "kind": "pass",
+      "actual": "capacity on sampled inputs",
+      "type": "",
+      "hash": "1f179780884205aebe21c44f800ceeff447269d2a0b76119d0eebe0dbef34610"
+    },
+    {
+      "id": "18.7",
+      "ok": true,
+      "kind": "pass",
+      "actual": "the whole family or nobody",
+      "type": "",
+      "hash": "ad7ea24545e2f394eab4cee03a0e5503ddc6cfd766f4b15e5d4a51b1c48d18e7"
+    },
+    {
+      "id": "18.8",
+      "ok": true,
+      "kind": "defined",
+      "actual": "defined FullRoom",
+      "type": "",
+      "hash": "290fdec4a71008e96971831a47eb8f74898e3a8003ef4bf34312e26f24eacb9b"
+    },
+    {
+      "id": "18.9",
+      "ok": true,
+      "kind": "pass",
+      "actual": "known attendance",
+      "type": "",
+      "hash": "fd3867c87bfbfa9a0a7a207ba4f14bad26bf589b33fe17526b3bbf9273934e75"
+    },
+    {
+      "id": "19.1",
+      "ok": true,
+      "kind": "defined",
+      "actual": "defined step",
+      "type": "",
+      "hash": "a770dc522ee890e6e57b4f8f61656500b6db764cf5307622bb87697ce4a411c7"
+    },
+    {
+      "id": "19.2",
+      "ok": true,
+      "kind": "value",
+      "actual": "[0, 1, 2, 3]",
+      "type": "Vec<u64>",
+      "hash": "1c6983a4ed28f4567f8584eb5b8f5d5555c77359343543b879db7e199006fa5c"
+    },
+    {
+      "id": "19.3",
+      "ok": true,
+      "kind": "value",
+      "actual": "([1, 0, 2, 0, 3, 1], [1, 0, 2, 0, 2, 1])",
+      "type": "(Vec<u64>, Vec<u64>)",
+      "hash": "743d7554cfe3083d19d1349d55f0d753b8c589f490fa2dc9c3d99a7331b6411c"
+    },
+    {
+      "id": "19.4",
+      "ok": true,
+      "kind": "pass",
+      "actual": "closed under both actions",
+      "type": "",
+      "hash": "bc4add4343e03013c6516908e4919b06fe296562dee3958478971b9047853b73"
+    },
+    {
+      "id": "20.1",
+      "ok": true,
+      "kind": "value",
+      "actual": "11",
+      "type": "i64",
+      "hash": "b384df560d3c2a922fe747e988717e25a52ede174992f06f6225a1e890fbec74"
+    },
+    {
+      "id": "20.2",
+      "ok": true,
+      "kind": "value",
+      "actual": "(704, 11, 0)",
+      "type": "(i64, i64, i64)",
+      "hash": "b85a8eb312bfccfaf12ef1b2e385ffa00a15daa206f7e5c7e41e3bb4f37e0e9c"
+    },
+    {
+      "id": "20.3",
+      "ok": true,
+      "kind": "value",
+      "actual": "(true, false)",
+      "type": "(bool, bool)",
+      "hash": "c404e986c7ee100b4bd66d3345aa6263476ba1eda6764a4fe67a949a365e32e5"
+    },
+    {
+      "id": "21.1",
+      "ok": true,
+      "kind": "value",
+      "actual": "[0, 1]",
+      "type": "Vec<i64>",
+      "hash": "4aaeabfb5a33aa4da438f8e334139ca9d016531caa5f9fe2b81b5745c2393caf"
+    },
+    {
+      "id": "21.2",
+      "ok": true,
+      "kind": "value",
+      "actual": "[0, 1, 0, 1]",
+      "type": "Vec<i64>",
+      "hash": "c1acb92c2085b7641755f9be53deed0ba82a948d4c8af4702f47ceb7c879a620"
+    },
+    {
+      "id": "21.3",
+      "ok": true,
+      "kind": "pass",
+      "actual": "a return must survive",
+      "type": "",
+      "hash": "cb7a4d3a41706bbac7d915ca23e70397b4666ce1bbe68cabf737a6b934daa9a0"
+    },
+    {
+      "id": "22.1",
+      "ok": true,
+      "kind": "value",
+      "actual": "[2, 3, 6, 6, 9, 10]",
+      "type": "Vec<i64>",
+      "hash": "6c4df8af7dfc5b39c3e3111ed0ee73cb6cfc880a69d04fd288bea62ca3b3ae7d"
+    },
+    {
+      "id": "22.2",
+      "ok": true,
+      "kind": "pass",
+      "actual": "a receipt for each purchase",
+      "type": "",
+      "hash": "e71ec9c034827e2c97065a1a424a75accef18d3541a31179fdca4e1958f2dbca"
+    },
+    {
+      "id": "23.1",
+      "ok": true,
+      "kind": "defined",
+      "actual": "defined Entry",
+      "type": "",
+      "hash": "a2ae9a00ca84bb88835e7d7c6f2bcc88b0e55a4135114041693bab356ab20a9e"
+    },
+    {
+      "id": "23.2",
+      "ok": true,
+      "kind": "value",
+      "actual": "41",
+      "type": "i64",
+      "hash": "2cc88a8d2b9721b278767489b7a2c238decc30af2753017c8f29e094062b4c0f"
+    },
+    {
+      "id": "23.3",
+      "ok": true,
+      "kind": "pass",
+      "actual": "priority and fallback",
+      "type": "",
+      "hash": "4e0f575c47e69f87aadab4f8de0db785941bb5d0927c9b675987b9ab0f5254b0"
+    },
+    {
+      "id": "23.4",
+      "ok": true,
+      "kind": "value",
+      "actual": "2",
+      "type": "u64",
+      "hash": "213114e7419bb8e65c766eee91d70e3f1a0c2585a637f88c3750aba620e57eb3"
+    },
+    {
+      "id": "24.1",
+      "ok": true,
+      "kind": "defined",
+      "actual": "defined count",
+      "type": "",
+      "hash": "f1931c4b7198517a81adf7376a4146b09a35a2ad1dbbdc1db446cdcc82a687af"
+    },
+    {
+      "id": "24.2",
+      "ok": true,
+      "kind": "value",
+      "actual": "(10, 184756)",
+      "type": "(i64, i64)",
+      "hash": "3f1cbb065476fad489a6253a9bafcb8de406fa81ce5c647ff1fe8593cf886175"
+    },
+    {
+      "id": "25.1",
+      "ok": true,
+      "kind": "value",
+      "actual": "[9, 9, 9, 3, 5]",
+      "type": "Vec<i64>",
+      "hash": "496883b79547f2093b58163205744e692c847062c910ffd0a8861cca0308fda9"
+    },
+    {
+      "id": "25.2",
+      "ok": true,
+      "kind": "pass",
+      "actual": "expiry, equality and negative data",
+      "type": "",
+      "hash": "70ecf07941ab65846f3c4b45c82224fb63ebc90638664bdb53acad58c6d41f9b"
+    },
+    {
+      "id": "26.1",
+      "ok": true,
+      "kind": "value",
+      "actual": "[1, 1]",
+      "type": "Vec<i64>",
+      "hash": "a9baa5b197600b6100d18eba94cf8d01f3d4abfb788a0d5c949f99fe9f2ccb0f"
+    },
+    {
+      "id": "26.2",
+      "ok": true,
+      "kind": "value",
+      "actual": "(4, 17)",
+      "type": "(u64, u64)",
+      "hash": "dfc23d73a34e529383f03ac75994230e01d5c30cf64fefe8fd649843bf021a62"
+    },
+    {
+      "id": "26.3",
+      "ok": true,
+      "kind": "pass",
+      "actual": "back to the same index",
+      "type": "",
+      "hash": "4a0509c76a8409b1733316bebac2ec25f5b41252127c0acceba2d2a9c2b1c6d5"
+    },
+    {
+      "id": "27.1",
+      "ok": true,
+      "kind": "defined",
+      "actual": "defined tickets",
+      "type": "",
+      "hash": "9fcb1ee83e5c54c19191a68c6857b6e3e3ed8a9fc2dea63db83694510555ab51"
+    },
+    {
+      "id": "27.2",
+      "ok": true,
+      "kind": "value",
+      "actual": "(2, 1)",
+      "type": "(u64, u64)",
+      "hash": "4481304427f45a835e1d2d10a81f434173c5c39cc667e2bd7107238b089f4ad1"
+    },
+    {
+      "id": "27.3",
+      "ok": true,
+      "kind": "defined",
+      "actual": "defined deal",
+      "type": "",
+      "hash": "6fd90cf6a741ade033f7302531a2338fafca8000afd2cc8c36c1db7576ab8855"
+    },
+    {
+      "id": "27.4",
+      "ok": true,
+      "kind": "value",
+      "actual": "[69, 20, 0, 0]",
+      "type": "Vec<u64>",
+      "hash": "6cb6ef94a270d523a199def4b27604253b9b6a46007bf63e2b536a9ce73c3739"
+    },
+    {
+      "id": "27.5",
+      "ok": true,
+      "kind": "value",
+      "actual": "18",
+      "type": "u64",
+      "hash": "45777e61f8e3455f8fa337fd11c289136d1ae00a50d19f427b64dd0e41799795"
+    }
+  ]
+}
