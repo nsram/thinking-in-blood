@@ -47,7 +47,8 @@ figcaption strong{color:var(--r);margin-right:.38em;font-weight:700}
 .listing{background:#eef3ee;border-top:2px solid var(--g);border-radius:0 0 5px 5px;padding:.7em .9em .9em}
 .listing .tiny{display:flex;justify-content:space-between;margin-bottom:1em;font-size:.63em}
 pre{font:normal .79em/1.57 var(--mono);margin:0;white-space:pre;overflow:auto;tab-size:4}
-pre span[data-n]::before{content:attr(data-n);font-size:.84em;color:#637773;display:inline-block;text-align:right;width:1.7em;padding-right:1.2em;user-select:none}
+.listing pre{background:linear-gradient(to right,#dde8dd 0,#dde8dd 2.46em,#eef3ee 2.46em)}
+pre span[data-n]::before{content:attr(data-n);font-size:.84em;color:#3d5a52;display:inline-block;text-align:right;width:1.7em;padding-right:1.2em;user-select:none;border-right:1px solid #b9ccc0}
 pre .sep{font-size:.42em}
 pre b{font-weight:500}.kw{color:#922443;font-weight:700}.st{color:#175c46}.ty{color:#285a82}.num{color:#93490c}
 .result{display:flex;align-items:baseline;gap:.8em;border-top:1px solid #c7d7ce;margin-top:.62em;padding-top:.45em;color:var(--g)}
@@ -99,6 +100,7 @@ p{margin:0 0 .74em;widows:2;orphans:2}
 pre{font-size:8pt;line-height:1.47;overflow:visible}
 .compact pre{font-size:7.52pt}
 pre span[data-n]::before{padding-right:.75em}
+.listing pre{background:linear-gradient(to right,#dde8dd 0,#dde8dd 2.10em,#eef3ee 2.10em)}
 .result samp{font-size:7.85pt}
 figure{padding:.55em 0 .4em}
 figure svg{max-height:2.18in;width:99%}

@@ -5,12 +5,12 @@ from tools.figures import plates,diagram
 esc=html.escape
 TITLE='Thinking in Blood'
 parts=[
-('I',1,'Beginnings','How does a machine know what we mean?','A small theatre opens its doors. We count seats, give each number a meaning and arrange the stage lights. The same calculation will look quite different as a formula, a tree and a sequence of machine steps.'),
-('II',4,'Representing the World','What should survive the journey from the world into a program?','Follow one sensor reading from a technician’s log to a formula that can be stored, interpreted and measured. Watch how the shape of the data suggests the shape of the program.'),
-('III',7,'Managing Complexity','What does a function owe its caller?','A helper may borrow a collection, reject a number or ask the outside world for information. Read a signature as a statement of responsibility. Then look for the choices it leaves open.'),
+('I',1,'Beginnings','How does a machine know what we mean?','A small theatre opens its doors. We count seats, give numbers meanings and count the settings of the stage lights. The same calculation will look quite different as a formula, a tree and a sequence of machine steps.'),
+('II',4,'Representing the World','What should survive the journey from the world into a program?','Follow sensor readings from a technician’s log, and a calibration formula that can be stored, interpreted and counted. Watch how the shape of the data suggests the shape of the program.'),
+('III',7,'Managing Complexity','What does a function owe its caller?','A helper may borrow a collection, reject a number or ask the outside world for information. Read a signature as a statement of responsibility. Then look for the choices that signature leaves open.'),
 ('IV',11,'Computing Together','What can happen while we wait?','An unfinished task makes room for another. From two ushers at a counter we will work our way to parallel reductions, with a stop along the way to ask what cancellation really cancels.'),
-('V',17,'Trusting Programs','What exactly have we established?','One incorrect comparison is enough to overbook a room. Trace the distance between spotting a mistake, excluding it on a set of inputs and proving it cannot reappear in a model.'),
-('VI',20,'Thinking Computationally','What did the first attempt teach us?','Eight puzzles revisit earlier ideas. Start anywhere. Predict one small result, keep a record of the surprise and read the solution whenever it would help. Then change just one assumption and see how far the answer travels.')]
+('V',17,'Trusting Programs','What exactly have we established?','One incorrect comparison is enough to overbook a room. Trace the distance between ruling a mistake out by construction, ruling it out for a tested set of inputs, and proving it cannot occur in a model.'),
+('VI',20,'Thinking Computationally','What did the first attempt teach us?','Eight puzzles revisit earlier ideas. Start anywhere, and follow a cross-reference back when a puzzle names one. Predict one small result, keep a record of the surprise and follow the worked solution whenever it would help. Then change just one assumption and see whether the answer still holds.')]
 data=[Path('text/%02d.md'%i).read_text().strip().split('\n\n') for i in range(37)]
 names=[x[0][2:] for x in data]
 def context(i):
