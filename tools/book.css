@@ -113,3 +113,8 @@ table{font-size:8.9pt}.table{overflow:visible}td,th{padding:.43em}
 .entry,.gloss p{font-size:9.9pt;line-height:1.39}.gloss p{font-size:9.25pt;line-height:1.39;margin-bottom:.55em}
 a{text-decoration:none;color:#106855}
 }
+#l6-11 pre{white-space:pre-wrap;overflow-wrap:anywhere}
+#l6-11 pre span[data-n]{display:block;padding-left:2.65em;text-indent:-2.65em;white-space:pre-wrap}
+#l6-11 pre span[data-n]::before{text-indent:0}
+#l6-11 pre .sep{display:block;height:1.47em}
+#l6-11 pre b{text-indent:0}

@@ -377,6 +377,46 @@
       "hash": "151c1d2670f26ac27484ecb342c4555fc78699baaa381faf186de02007eeda5c"
     },
     {
+      "id": "06.11",
+      "ok": true,
+      "kind": "value",
+      "actual": "Reading { sensor: 2, degrees: 4 }",
+      "type": "Reading",
+      "hash": "180ceee3171058b8dc17aa4ff900626c848b75783c64fb572ff0feec3b3dec0b"
+    },
+    {
+      "id": "06.12",
+      "ok": true,
+      "kind": "error",
+      "actual": "type_argument: a heap owner, which std.Clone duplicates and std.Copy does not\n  choose(true, \"sun\", \"orbit\")\n  ^",
+      "type": "",
+      "hash": "4e2af51990ed7fab21735dafcdb32c339679f2ee4b4026009893578ad8034c02"
+    },
+    {
+      "id": "06.13",
+      "ok": true,
+      "kind": "value",
+      "actual": "(7, true)",
+      "type": "(i64, bool)",
+      "hash": "b912d9b6d70691fbf467b8b57b9d87b4d876efd995712c8ce5ebc2876dec0532"
+    },
+    {
+      "id": "06.14",
+      "ok": true,
+      "kind": "value",
+      "actual": "(true, false)",
+      "type": "(bool, bool)",
+      "hash": "444a9918ba19860cb31615ac2fd3cd4b1992f1064c747d2692bf8c81c435e9b5"
+    },
+    {
+      "id": "06.15",
+      "ok": true,
+      "kind": "value",
+      "actual": "8",
+      "type": "i64",
+      "hash": "b286ef88fc4026713f2308ca554ade947c4324a51a040dad61225f233f41efa7"
+    },
+    {
       "id": "07.1",
       "ok": true,
       "kind": "value",

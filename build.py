@@ -4,7 +4,7 @@ import html,re,json,hashlib
 from tools.figures import plates,diagram
 esc=html.escape
 TITLE='Thinking in Blood'
-REVISION='r02'
+REVISION='r03'
 REVISION_DATE='30 December 2026'
 FAVICON='<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' viewBox=\'0 0 32 32\'%3E%3Crect width=\'32\' height=\'32\' rx=\'7\' fill=\'%23601d30\'/%3E%3Cpath d=\'M5 8Q11 7 16 11Q21 7 27 8V24Q21 23 16 26Q11 23 5 24ZM16 11V26\' fill=\'none\' stroke=\'%23ffedd6\' stroke-width=\'2\'/%3E%3C/svg%3E">'
 parts=[
@@ -61,7 +61,7 @@ def code(b,i,k):
         high=syntax(l) if tag not in ('lean','shell') else esc(l)
         lines.append(f'<span data-n="{n}">{high}</span>')
     ident=f'{i}.{k}' if i<=27 else f'{label(i)[-1]}.{k}'
-    return f'<div class="listing{st}{cl}" id="l{i}-{k}"><div class="tiny"><span>{badge}</span><span>{ident}</span></div><pre>'+ '\n'.join(lines)+'</pre>'+result+'</div>'
+    return f'<div class="listing{st}{cl}" id="l{i}-{k}"><div class="tiny"><span>{badge}</span><span>{ident}</span></div><pre>'+ ('' if (i,k)==(6,11) else '\n').join(lines)+'</pre>'+result+'</div>'
 def body(i):
     buf=[];fig=0;k=0;sect=0
     for b in data[i][1:]:
