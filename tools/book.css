@@ -12,6 +12,7 @@ a:hover{color:var(--r)}:focus-visible{outline:2px solid var(--r)}
 .vtitle,.vfoot,.eyebrow,.tiny{font:700 .68em/1.42 var(--s);letter-spacing:.145em;text-transform:uppercase}
 .vtitle,.vfoot{color:#edceaa}.vtitle{border-top:1px solid #ddbb9c90;padding-top:1.25em}
 .vfoot{display:flex;justify-content:space-between;gap:1em;align-items:end;letter-spacing:.09em;border-top:1px solid #ddbb9c90;padding-top:1.5em}
+.vrevision{font:400 .64em/1.4 var(--s);color:#d9b9a0;margin-top:1.1em}
 .subtitle{font-size:clamp(20px,3.5vw,30px);line-height:1.32;letter-spacing:-.02em}
 #cover svg{width:108%;margin:5% -4% 3%}
 #contents,article,.part{padding:7% 11%}
@@ -47,8 +48,8 @@ figcaption strong{color:var(--r);margin-right:.38em;font-weight:700}
 .listing{background:#eef3ee;border-top:2px solid var(--g);border-radius:0 0 5px 5px;padding:.7em .9em .9em}
 .listing .tiny{display:flex;justify-content:space-between;margin-bottom:1em;font-size:.63em}
 pre{font:normal .79em/1.57 var(--mono);margin:0;white-space:pre;overflow:auto;tab-size:4}
-.listing pre{background:linear-gradient(to right,#dde8dd 0,#dde8dd 2.46em,#eef3ee 2.46em)}
-pre span[data-n]::before{content:attr(data-n);font-size:.84em;color:#3d5a52;display:inline-block;text-align:right;width:1.7em;padding-right:1.2em;user-select:none;border-right:1px solid #b9ccc0}
+.listing pre{background:linear-gradient(to right,#dde8dd 0,#dde8dd 1.78em,#eef3ee 1.78em)}
+pre span[data-n]::before{content:attr(data-n);font-size:.84em;color:#3d5a52;display:inline-block;text-align:right;width:1.7em;padding-right:.42em;user-select:none;border-right:1px solid #b9ccc0;margin-right:.95em}
 pre .sep{font-size:.42em}
 pre b{font-weight:500}.kw{color:#922443;font-weight:700}.st{color:#175c46}.ty{color:#285a82}.num{color:#93490c}
 .result{display:flex;align-items:baseline;gap:.8em;border-top:1px solid #c7d7ce;margin-top:.62em;padding-top:.45em;color:var(--g)}
@@ -60,7 +61,7 @@ th,td{vertical-align:top;padding:.55em;border-bottom:1px solid var(--line)}
 th{font-weight:700;color:#fffaf1;background:var(--g)}tr:nth-child(even){background:#f0eee2}
 .entry,.gloss p{font:500 .91em/1.56 var(--s);margin-bottom:.8em;break-inside:avoid}.entry strong,.gloss strong{color:var(--r)}
 @media screen and (max-width:700px){body{font-size:17px}article,#contents,.part{padding:10% 6%}.bar{font-size:13px;gap:1em}.bar a:first-child{font-size:16px}#cover{padding:12% 7% 8%;min-height:auto}#cover svg{margin:14% -4% 9%}.vfoot,.vtitle{font-size:.56em}.vfoot span:last-child{text-align:right}pre{font-size:.74em}.listing{padding:.72em}.tc{font-size:.92em}.qa{padding:1em}nav{font-size:.74em}.tpart{font-size:1.12em}th,td{padding:.42em}figure{padding-inline:0}.eyebrow{font-size:.64em}h2{font-size:2.12em}#cover h1{font-size:16vw}}
-@media screen and (max-width:850px){.part h2{font-size:min(10vw,45px)}pre{white-space:pre-wrap;overflow-wrap:anywhere}pre span[data-n]{display:block;padding-left:2.55em;text-indent:-2.55em}pre span[data-n]::before{text-indent:0}pre{white-space:normal}pre span[data-n]{white-space:pre-wrap}pre .sep{display:block;height:.7em}pre b{text-indent:0}p,td,.tc span{overflow-wrap:anywhere}}
+@media screen and (max-width:850px){.part h2{font-size:min(10vw,45px)}pre{white-space:pre-wrap;overflow-wrap:anywhere}pre span[data-n]{display:block;padding-left:2.65em;text-indent:-2.65em}pre span[data-n]::before{text-indent:0}pre{white-space:normal}pre span[data-n]{white-space:pre-wrap}pre .sep{display:block;height:.7em}pre b{text-indent:0}p,td,.tc span{overflow-wrap:anywhere}}
 @media screen and (max-width:380px){#c24 th,#c24 td{font-size:12px;padding:.34em .22em}.tc b{min-width:1.25em}.part h2{font-size:9.6vw}}
 @page{size:5.25in 8in;margin:.57in .52in .59in}
 @media screen and (min-width:701px) and (max-width:850px){.part h2{font-size:6vw}}
@@ -74,7 +75,7 @@ body{font:11pt/1.44 var(--ser)}
 #cover h1{font-size:53pt;line-height:1.01;margin:.56em 0 .32em}
 #cover .subtitle{font-size:17pt}
 #cover svg{width:113%;margin:auto -6.5% .14in}
-.vtitle{font-size:8pt}#c00 h3:last-of-type{break-before:page}#c00 p{widows:3;orphans:3}.vfoot{font-size:7pt}
+.vtitle{font-size:8pt}#c00 h3:last-of-type{break-before:page}#c00 p{widows:3;orphans:3}.vfoot{font-size:7pt}.vrevision{font-size:6.6pt;margin-top:7pt}
 #contents,article,.part{padding:0;border:0!important}
 .toc,article,.part{break-before:page}
 .toc+.toc{margin:0}.toc+.toc h2,.toc+.toc .eyebrow{display:block}
@@ -99,8 +100,8 @@ p{margin:0 0 .74em;widows:2;orphans:2}
 .listing .tiny{font-size:6.6pt}
 pre{font-size:8pt;line-height:1.47;overflow:visible}
 .compact pre{font-size:7.52pt}
-pre span[data-n]::before{padding-right:.75em}
-.listing pre{background:linear-gradient(to right,#dde8dd 0,#dde8dd 2.10em,#eef3ee 2.10em)}
+pre span[data-n]::before{padding-right:.42em}
+.listing pre{background:linear-gradient(to right,#dde8dd 0,#dde8dd 1.78em,#eef3ee 1.78em)}
 .result samp{font-size:7.85pt}
 figure{padding:.55em 0 .4em}
 figure svg{max-height:2.18in;width:99%}

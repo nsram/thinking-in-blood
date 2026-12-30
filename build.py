@@ -4,6 +4,9 @@ import html,re,json,hashlib
 from tools.figures import plates,diagram
 esc=html.escape
 TITLE='Thinking in Blood'
+REVISION='r02'
+REVISION_DATE='30 December 2026'
+FAVICON='<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' viewBox=\'0 0 32 32\'%3E%3Crect width=\'32\' height=\'32\' rx=\'7\' fill=\'%23601d30\'/%3E%3Cpath d=\'M5 8Q11 7 16 11Q21 7 27 8V24Q21 23 16 26Q11 23 5 24ZM16 11V26\' fill=\'none\' stroke=\'%23ffedd6\' stroke-width=\'2\'/%3E%3C/svg%3E">'
 parts=[
 ('I',1,'Beginnings','How does a machine know what we mean?','A small theatre opens its doors. We count seats, give numbers meanings and count the settings of the stage lights. The same calculation will look quite different as a formula, a tree and a sequence of machine steps.'),
 ('II',4,'Representing the World','What should survive the journey from the world into a program?','Follow sensor readings from a technician’s log, and a calibration formula that can be stored, interpreted and counted. Watch how the shape of the data suggests the shape of the program.'),
@@ -114,9 +117,9 @@ def contents(pg):
 def make(pg={}):
     global verified
     verified={r['id']:r for r in json.load(open('verification.json'))['rows']}
-    out=['<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#601d30"><title>Thinking in Blood · Programming, Computation, and the Ideas Behind Them</title><style>'+Path('tools/book.css').read_text()+'</style></head><body>']
+    out=['<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#601d30">'+FAVICON+'<title>Thinking in Blood · Programming, Computation, and the Ideas Behind Them</title><style>'+Path('tools/book.css').read_text()+'</style></head><body>']
     out.append('<div class="bar"><a href="#cover">Thinking in Blood</a><a href="#contents">Contents</a><a href="#c35">Index</a></div><main>')
-    out.append('<section id="cover"><div class="vtitle">A Blood Notebook companion</div><h1>Thinking<br><i>in</i> Blood</h1><div class="subtitle">Programming, Computation,<br>and the Ideas Behind Them</div>'+plates()+'<div class="vfoot"><span>Review edition</span><span>Blood 0.0.25 &nbsp; / &nbsp; Pre-alpha</span></div></section>')
+    out.append('<section id="cover"><div class="vtitle">A Blood Notebook companion</div><h1>Thinking<br><i>in</i> Blood</h1><div class="subtitle">Programming, Computation,<br>and the Ideas Behind Them</div>'+plates()+'<div class="vfoot"><span>Review edition</span><span>Blood 0.0.25 &nbsp; / &nbsp; Pre-alpha</span></div><div class="vrevision">Revision '+esc(REVISION)+' · '+esc(REVISION_DATE)+'</div></section>')
     out+=[contents(pg),section(0)]
     for j,(roman,k,name,question,desc) in enumerate(parts):
         out.append(f'<section class="part" id="p{j}"><div class="eyebrow">Part {roman}</div><h2>{name}</h2><p>{question}</p><p>{desc}</p><div class="arc">'+plates(j+1)+'</div></section>')
